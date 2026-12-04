@@ -1,10 +1,15 @@
-# FruitSense · App Android
+# <img src="docs/logo.webp" alt="" height="36"> FruitSense · App Android
 
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 App Android del medidor de maduración de jitomate **FruitSense**, construida con **Capacitor**. Usa la misma interfaz que la versión web y consulta la API de FruitSense por Wi-Fi en la red local para mostrar las mediciones del ESP32, calibrar el sensor y ver la etapa de maduración de cada jitomate.
 
 > El código de la interfaz web y la API en PHP está en [fruitsense-web](https://github.com/wiberhase/fruitsense-web).
+
+<p align="center">
+  <img src="docs/fruitsense-app.webp" alt="Dos pantallas de la app FruitSense: medición en curso y cámara lista para el siguiente jitomate" width="440">
+</p>
+<p align="center"><sub>Pantalla principal durante una medición (izquierda) y esperando el siguiente jitomate (derecha).</sub></p>
 
 ## Cómo funciona
 
